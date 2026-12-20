@@ -1,0 +1,5 @@
+Zrodla materialow na stronie
+plik | autor | zrodlo | licencja
+assets/fonts/epilogue-*.woff2 | Etcetera Type Co (Tyler Finck) | pakiet npm @fontsource/epilogue 5.3.0 (Google Fonts) | SIL Open Font License 1.1 (assets/fonts/OFL-Epilogue.txt)
+assets/fonts/libre-baskerville-*.woff2 | Impallari Type (Pablo Impallari) | pakiet npm @fontsource/libre-baskerville 5.3.0 (Google Fonts) | SIL Open Font License 1.1 (assets/fonts/OFL-Libre-Baskerville.txt)
+Zdjecia: brak, na stronie sa placeholdery. Dopisz tu kazde dodane zdjecie.

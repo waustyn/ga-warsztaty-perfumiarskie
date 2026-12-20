@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Warsztaty perfumiarskie w Krakowie - stwórz własny zapach</title>
+<meta name="description" content="Warsztaty perfumiarskie w Krakowie. Złożysz własną kompozycję i wyjdziesz z flakonem 30 ml oraz zapisaną recepturą.">
+<link rel="icon" href="data:,">
+<link rel="preload" href="assets/fonts/epilogue-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/libre-baskerville-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main>
+
+  <!-- 1. Pierwszy ekran -->
+  <section id="hero" class="hero" aria-labelledby="hero-tytul">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <h1 id="hero-tytul">Stwórz własny zapach i zabierz go do domu</h1>
+        <p class="lead">Warsztaty perfumiarskie w Krakowie. Złożysz własną kompozycję i wyjdziesz z flakonem 30 ml oraz zapisaną recepturą.</p>
+        <ul class="facts" aria-label="Najważniejsze informacje">
+          <li>3,5-4 godziny</li>
+          <li>Kraków</li>
+          <li>weekendy</li>
+          <li>do 10 osób</li>
+          <li>350 zł od osoby</li>
+        </ul>
+        <a class="btn" id="cta-hero" href="#rezerwacja" data-cta-location="hero">Zarezerwuj miejsce</a>
+        <p class="micro">Płatność online, terminy w weekendy</p>
+      </div>
+      <div class="ph ph-hero" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- 2. Rezerwacja (formularz) -->
+  <section id="rezerwacja" class="rezerwacja" aria-labelledby="rezerwacja-tytul">
+    <div class="wrap">
+      <h2 id="rezerwacja-tytul" tabindex="-1">Zarezerwuj miejsce</h2>
+      <div class="rez-grid">
+
+        <aside class="summary" aria-labelledby="podsumowanie-tytul">
+          <h3 id="podsumowanie-tytul">Podsumowanie</h3>
+          <p class="price">350 zł od osoby</p>
+          <p>W cenie: składniki, flakon 30 ml i zapisana receptura.</p>
+          <p class="summary-total" aria-live="polite">Razem: <strong class="js-total">350 zł</strong> <span id="osoby-opis">(1 osoba)</span></p>
+          <div class="summary-date" aria-live="polite">
+            <p id="termin-wybor">Termin: nie wybrano</p>
+            <p id="termin-koniec" class="summary-end" hidden></p>
+          </div>
+        </aside>
+
+        <form id="lead-form" class="form" novalidate>
+          <fieldset>
+            <legend>1. Termin i liczba osób</legend>
+            <fieldset class="cal" aria-describedby="termin-pomoc termin-blad">
+              <legend class="cal-month">Grudzień 2026 <span class="req">(wymagane)</span></legend>
+              <div class="cal-head" aria-hidden="true">
+                <span>Pn</span><span>Wt</span><span>Śr</span><span>Cz</span><span>Pt</span><span>So</span><span>Nd</span>
+              </div>
+              <div class="cal-grid">
+                  <span class="cal-day is-empty" aria-hidden="true"></span>
+                  <span class="cal-day is-off" aria-hidden="true">1</span>
+                  <span class="cal-day is-off" aria-hidden="true">2</span>
+                  <span class="cal-day is-off" aria-hidden="true">3</span>
+                  <span class="cal-day is-off" aria-hidden="true">4</span>
+                  <label class="cal-day"><input type="radio" name="termin" id="termin-05" value="2026-12-05" data-start="11:00" data-end="ok. 14:30-15:00" required><span class="cal-box"><span class="cal-num" aria-hidden="true">5</span><span class="cal-time" aria-hidden="true">11:00</span><span class="sr">sobota, 5 grudnia 2026, godz. 11:00</span></span></label>
+                  <label class="cal-day"><input type="radio" name="termin" id="termin-06" value="2026-12-06" data-start="12:00" data-end="ok. 15:30-16:00" required><span class="cal-box"><span class="cal-num" aria-hidden="true">6</span><span class="cal-time" aria-hidden="true">12:00</span><span class="sr">niedziela, 6 grudnia 2026, godz. 12:00</span></span></label>
+                  <span class="cal-day is-off" aria-hidden="true">7</span>
+                  <span class="cal-day is-off" aria-hidden="true">8</span>
+                  <span class="cal-day is-off" aria-hidden="true">9</span>
+                  <span class="cal-day is-off" aria-hidden="true">10</span>
+                  <span class="cal-day is-off" aria-hidden="true">11</span>
+                  <label class="cal-day"><input type="radio" name="termin" id="termin-12" value="2026-12-12" data-start="11:00" data-end="ok. 14:30-15:00" required><span class="cal-box"><span class="cal-num" aria-hidden="true">12</span><span class="cal-time" aria-hidden="true">11:00</span><span class="sr">sobota, 12 grudnia 2026, godz. 11:00</span></span></label>
+                  <label class="cal-day"><input type="radio" name="termin" id="termin-13" value="2026-12-13" data-start="12:00" data-end="ok. 15:30-16:00" required><span class="cal-box"><span class="cal-num" aria-hidden="true">13</span><span class="cal-time" aria-hidden="true">12:00</span><span class="sr">niedziela, 13 grudnia 2026, godz. 12:00</span></span></label>
+                  <span class="cal-day is-off" aria-hidden="true">14</span>
+                  <span class="cal-day is-off" aria-hidden="true">15</span>
+                  <span class="cal-day is-off" aria-hidden="true">16</span>
+                  <span class="cal-day is-off" aria-hidden="true">17</span>
+                  <span class="cal-day is-off" aria-hidden="true">18</span>
+                  <label class="cal-day"><input type="radio" name="termin" id="termin-19" value="2026-12-19" data-start="11:00" data-end="ok. 14:30-15:00" required><span class="cal-box"><span class="cal-num" aria-hidden="true">19</span><span class="cal-time" aria-hidden="true">11:00</span><span class="sr">sobota, 19 grudnia 2026, godz. 11:00</span></span></label>
+                  <label class="cal-day"><input type="radio" name="termin" id="termin-20" value="2026-12-20" data-start="12:00" data-end="ok. 15:30-16:00" required><span class="cal-box"><span class="cal-num" aria-hidden="true">20</span><span class="cal-time" aria-hidden="true">12:00</span><span class="sr">niedziela, 20 grudnia 2026, godz. 12:00</span></span></label>
+                  <span class="cal-day is-off" aria-hidden="true">21</span>
+                  <span class="cal-day is-off" aria-hidden="true">22</span>
+                  <span class="cal-day is-off" aria-hidden="true">23</span>
+                  <span class="cal-day is-off" aria-hidden="true">24</span>
+                  <span class="cal-day is-off" aria-hidden="true">25</span>
+                  <label class="cal-day"><input type="radio" name="termin" id="termin-26" value="2026-12-26" data-start="11:00" data-end="ok. 14:30-15:00" required><span class="cal-box"><span class="cal-num" aria-hidden="true">26</span><span class="cal-time" aria-hidden="true">11:00</span><span class="sr">sobota, 26 grudnia 2026, godz. 11:00</span></span></label>
+                  <label class="cal-day"><input type="radio" name="termin" id="termin-27" value="2026-12-27" data-start="12:00" data-end="ok. 15:30-16:00" required><span class="cal-box"><span class="cal-num" aria-hidden="true">27</span><span class="cal-time" aria-hidden="true">12:00</span><span class="sr">niedziela, 27 grudnia 2026, godz. 12:00</span></span></label>
+                  <span class="cal-day is-off" aria-hidden="true">28</span>
+                  <span class="cal-day is-off" aria-hidden="true">29</span>
+                  <span class="cal-day is-off" aria-hidden="true">30</span>
+                  <span class="cal-day is-off" aria-hidden="true">31</span>
+              </div>
+              <p class="hint" id="termin-pomoc">Warsztat trwa 3,5-4 godziny.</p>
+              <p class="error" id="termin-blad" hidden></p>
+            </fieldset>
+            <div class="field field-osoby">
+              <label for="osoby">Liczba osób <span class="req">(wymagane)</span></label>
+              <select id="osoby" name="osoby" required aria-describedby="osoby-pomoc">
+                <option value="1" selected>1 osoba</option>
+                <option value="2">2 osoby</option>
+                <option value="3">3 osoby</option>
+                <option value="4">4 osoby</option>
+                <option value="5">5 osób</option>
+                <option value="6">6 osób</option>
+                <option value="7">7 osób</option>
+                <option value="8">8 osób</option>
+                <option value="9">9 osób</option>
+                <option value="10">10 osób</option>
+              </select>
+              <p class="hint" id="osoby-pomoc">W grupie jest najwyżej 10 miejsc.</p>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>2. Dane osoby rezerwującej</legend>
+            <div class="field">
+              <label for="imie">Imię <span class="req">(wymagane)</span></label>
+              <input type="text" id="imie" name="imie" autocomplete="off" required aria-describedby="imie-blad">
+              <p class="error" id="imie-blad" hidden></p>
+            </div>
+            <div class="field">
+              <label for="email">E-mail <span class="req">(wymagane)</span></label>
+              <input type="email" id="email" name="email" autocomplete="off" inputmode="email" required aria-describedby="email-blad">
+              <p class="error" id="email-blad" hidden></p>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>3. Płatność online</legend>
+            <p class="pay-note">Do zapłaty: <strong class="js-total">350 zł</strong>. Rezerwację kończy kliknięcie przycisku poniżej.</p>
+          </fieldset>
+
+          <button type="submit" class="btn btn-submit" id="submit-btn">Zapisz i zapłać</button>
+          <p class="micro">Zmiana terminu lub rezygnacja możliwa z wyprzedzeniem.</p>
+
+          <div id="form-status" class="status is-error" role="alert" hidden></div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="argumenty">
+
+    <!-- 3. Co zabierasz do domu -->
+    <section id="oferta" class="blok" aria-labelledby="oferta-tytul">
+      <div class="wrap duo">
+        <div>
+          <h2 id="oferta-tytul">Co zabierasz do domu</h2>
+          <ul class="list">
+            <li>Flakon 30 ml z własnym zapachem</li>
+            <li>Zapisana receptura</li>
+          </ul>
+          <p class="note">Zapach wymaga maceracji przez minimum 7 dni przed pierwszym użyciem.</p>
+          <a class="btn btn-section" id="cta-oferta" href="#rezerwacja" data-cta-location="oferta">Zarezerwuj miejsce</a>
+        </div>
+        <div class="ph ph-tall" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- 4. Czego się nauczysz -->
+    <section id="nauka" class="blok" aria-labelledby="nauka-tytul">
+      <div class="wrap">
+        <h2 id="nauka-tytul">Czego się nauczysz</h2>
+        <p>Poznasz zasady budowania kompozycji zapachowej.</p>
+        <ul class="tiles">
+          <li>
+            <h3>Dobór nut</h3>
+            <p>Nauczysz się dobierać nuty tak, żeby zapach tworzył spójną całość, od pierwszego wrażenia po ślad, który zostaje na skórze.</p>
+          </li>
+          <li>
+            <h3>Metoda wachlarza</h3>
+            <p>Sprawdzisz, jak surowce brzmią razem, zanim zmieszasz choćby kroplę. Szybciej odrzucisz nietrafione połączenia i zostawisz te, które Ci odpowiadają.</p>
+          </li>
+          <li>
+            <h3>Tworzenie akordów</h3>
+            <p>Połączysz kilka surowców w jeden wyrazisty efekt, który nada Twojej kompozycji charakter.</p>
+          </li>
+          <li>
+            <h3>Stężenia robocze</h3>
+            <p>Surowce przygotowujemy wcześniej w odpowiednich stężeniach, więc od razu są gotowe do mieszania. Zamiast odmierzać i rozcieńczać, skupisz się na komponowaniu.</p>
+          </li>
+        </ul>
+        <a class="btn btn-section" id="cta-nauka" href="#rezerwacja" data-cta-location="nauka">Zarezerwuj miejsce</a>
+      </div>
+    </section>
+
+    <!-- 5. Czy dam radę? -->
+    <section id="obiekcja" class="blok" aria-labelledby="obiekcja-tytul">
+      <div class="wrap narrow">
+        <div>
+          <h2 id="obiekcja-tytul">Czy dam radę?</h2>
+          <p class="quote">Lubisz perfumy, ale nie wiesz jeszcze, jak się je tworzy?</p>
+          <p>Prowadzący konsultuje z Tobą proces twórczy na bieżąco, a grupa liczy najwyżej 10 osób. Wychodzisz z własną recepturą zapisaną na warsztacie.</p>
+          <a class="btn btn-section" id="cta-obiekcja" href="#rezerwacja" data-cta-location="obiekcja">Zarezerwuj miejsce</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Zasady rezerwacji -->
+    <section id="zasady" class="blok" aria-labelledby="zasady-tytul">
+      <div class="wrap">
+        <div class="card">
+          <h2 id="zasady-tytul">Zasady rezerwacji</h2>
+          <p>Płatność online przy rezerwacji. Zmiana terminu lub rezygnacja jest możliwa z wyprzedzeniem, zgodnie z prawem konsumenta.</p>
+          <a class="btn btn-section" id="cta-zasady" href="#rezerwacja" data-cta-location="zasady">Zarezerwuj miejsce</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+</main>
+
+<!-- Potwierdzenie rezerwacji (okno) -->
+<dialog id="potwierdzenie" class="modal" aria-labelledby="potwierdzenie-tytul" aria-describedby="potwierdzenie-tekst">
+  <h2 id="potwierdzenie-tytul">Miejsce zarezerwowane</h2>
+  <p id="potwierdzenie-tekst">Do zobaczenia na warsztacie: <strong id="potwierdzenie-termin"></strong>. Rezerwacja dla: <span id="potwierdzenie-osoby"></span>. Szacowane zakończenie: <span id="potwierdzenie-koniec"></span>.</p>
+  <form method="dialog">
+    <button type="submit" class="btn" id="potwierdzenie-zamknij">Zamknij</button>
+  </form>
+</dialog>
+
+<!-- Stały pasek na telefonie, widoczny po minięciu formularza -->
+<div id="pasek" class="pasek">
+  <a class="btn" id="cta-pasek" href="#rezerwacja" data-cta-location="pasek_dolny" tabindex="-1">Zarezerwuj miejsce</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
