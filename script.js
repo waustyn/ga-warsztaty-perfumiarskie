@@ -209,4 +209,40 @@
   }, { passive: true });
   window.addEventListener('resize', updatePasek);
   updatePasek();
+
+  /* ---------- Zgody (Cookiebot) ---------- */
+  // Przycisk "Ustawienia prywatności" ponownie otwiera baner Cookiebot.
+  var privacyBtn = document.getElementById('ustawienia-prywatnosci');
+  privacyBtn.addEventListener('click', function () {
+    if (window.Cookiebot && typeof window.Cookiebot.renew === 'function') {
+      window.Cookiebot.renew();
+    }
+  });
+
+  // Po cofnięciu wcześniej udzielonej kategorii przeładowujemy stronę, żeby
+  // załadowane wcześniej biblioteki przestały działać. Pierwsze zdarzenie po
+  // wczytaniu strony tylko zapisuje stan, więc nie powstaje pętla odświeżania.
+  var CATEGORIES = ['preferences', 'statistics', 'marketing'];
+  var lastConsent = null;
+
+  function readConsent() {
+    var c = (window.Cookiebot && window.Cookiebot.consent) || {};
+    var state = {};
+    CATEGORIES.forEach(function (k) { state[k] = c[k] === true; });
+    return state;
+  }
+
+  window.addEventListener('CookiebotOnConsentReady', function () {
+    var current = readConsent();
+    if (lastConsent) {
+      var revoked = CATEGORIES.some(function (k) {
+        return lastConsent[k] && !current[k];
+      });
+      if (revoked) {
+        window.location.reload();
+        return;
+      }
+    }
+    lastConsent = current;
+  });
 })();

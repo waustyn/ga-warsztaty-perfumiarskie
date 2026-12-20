@@ -151,6 +151,14 @@ input[aria-invalid="true"], select[aria-invalid="true"] { border-color: var(--er
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 1.5rem; }
 .btn-section { display: none; }
 
+/* Stopka */
+.stopka { border-top: 1px solid var(--line); padding: 1.5rem 0 2rem; }
+.link-btn {
+  background: none; border: 0; padding: 0.5rem 0; min-height: 44px; cursor: pointer;
+  font: 400 0.9375rem/1.4 var(--sans); color: var(--muted); text-decoration: underline;
+}
+.link-btn:hover { color: var(--ink); }
+
 /* Okno potwierdzenia */
 .modal {
   width: min(28rem, calc(100% - 2.5rem)); padding: 2rem 1.75rem 1.75rem;
